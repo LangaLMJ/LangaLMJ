@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=FFB86C&center=true&vCenter=true&width=600&lines=Solving+real+problems+using+software;Open+to+software+engineering%2C+BA+%26+data+science+roles" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=FFB86C&center=true&vCenter=true&width=800&lines=Solving+real+problems+using+software;Open+to+software+engineering%2C+BA+%26+data+science+roles" alt="Typing intro" />
   </a>
 </p>
 
