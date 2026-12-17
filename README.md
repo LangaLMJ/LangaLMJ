@@ -1,12 +1,12 @@
 <!-- GitHub profile README for LangaLMJ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8c42,100:ffb86c&height=200&section=header&text=Langa%20Malaza&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Business%20Analyst&descAlignY=58&descSize=18" alt="Langa Malaza banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8c42,100:ffb86c&height=200&section=header&text=Langa%20Malaza&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Business%20Analyst%20%7C%20Data%20Scientist&descAlignY=58&descSize=18" alt="Langa Malaza banner" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=FFB86C&center=true&vCenter=true&width=600&lines=Solving+real+problems+using+software;Open+to+graduate+dev+%26+BA+roles" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=FFB86C&center=true&vCenter=true&width=600&lines=Solving+real+problems+using+software;Open+to+software+engineering%2C+BA+%26+data+science+roles" alt="Typing intro" />
   </a>
 </p>
 
@@ -15,6 +15,9 @@
   <a href="https://langalmj.github.io/langa-lmj/"><img src="https://img.shields.io/badge/Portfolio-ffb86c?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNSAxNSAwIDAgMSAwIDIwYTE1IDE1IDAgMCAxIDAtMjB6Ii8+PC9zdmc+" alt="Portfolio" /></a>
   <a href="mailto:lanmaljrlm@gmail.com"><img src="https://img.shields.io/badge/Email-ffb86c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+> [!NOTE]
+> **My repositories are private.** If you'd like to see the code for an interview, or you're interested in collaborating, reach out by [email](mailto:lanmaljrlm@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/langa-lmj/) and I'll give you access.
 
 ---
 
@@ -25,7 +28,7 @@ I'm Langa, a **B. Computer Information Systems (Honours)** graduate. I build int
 I work on both sides of a project: working out what users actually need, then building software that meets it. I care about user-centred design, clean structure and code that's easy to maintain.
 
 - 🔭 Currently building **TracSafe VR**, a tractor safety training simulator.
-- 🎯 Looking for **graduate / junior software developer and business analyst roles**
+- 🎯 Looking for **graduate / junior software engineer, business analyst and data scientist roles**
 - 💬 Ask me about **C#, Unity or business analysis**
 
 ---
@@ -57,6 +60,17 @@ I work on both sides of a project: working out what users actually need, then bu
 | 🎮 **Simulation & hardware** | Unity (Meta Quest 3), ESP32 firmware, UDP networking, USB HID devices |
 
 </div>
+
+---
+
+## 🛠️ What I'm working on
+
+| Project | What it is | Tech stack |
+|---|---|---|
+| 🚜 **TracSafe VR** | A VR tractor safety training simulator for agricultural students, built for my master's research. A real Logitech G29 steering wheel drives the tractor in the headset. | `C#` `Unity 6 (URP)` `Meta Quest 3` `ESP32-S3` `UDP` |
+| 🛡️ **SentinelTrap** | An SSH honeypot that captures attacker activity and feeds it into a threat-intelligence dashboard. | `Python` `Docker` `Cowrie` `SQLite` `MongoDB` `Streamlit` |
+| 🎬 **AfterCredits** | A movie, series and anime recommendation engine that learns your taste from what you actually watch. | `Supabase` `Web` |
+| 📇 **Landela** | A job-hunt tool that finds hiring contacts at companies and tracks applications and follow-ups. | `Supabase` `GitHub Actions` |
 
 ---
 
